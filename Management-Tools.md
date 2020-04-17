@@ -1,0 +1,1 @@
+//honestyly just takew that smack about all your management tools- trello, discord, messenger etc. you know the drill 

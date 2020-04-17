@@ -1,0 +1,1 @@
+//use a GANTT chart ayesies- also the requirements technique with the cards- priority/resources and then make priority chart. Link to 4.2C task meybe

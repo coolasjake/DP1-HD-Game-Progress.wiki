@@ -1,0 +1,1 @@
+// show initial brainstorming stage of product ideas
