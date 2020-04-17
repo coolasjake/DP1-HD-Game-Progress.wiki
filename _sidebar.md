@@ -26,6 +26,7 @@
 
 **Reflection**
 * [Project Management/Techniques Reflection](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Project-Management-Techniques-Reflection)
+* [Overcoming Difficulties](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Overcoming-Difficulties)
 * [Supervisor Notes](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Supervisor-Notes) 
 * [Meeting Notes/Agendas](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Meeting-Notes-Agendas)
 * [Meeting the Brief/Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Meeting-the-Brief) 
