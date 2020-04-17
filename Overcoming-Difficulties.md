@@ -1,0 +1,1 @@
+//talk about what we struggled with and how we overcome it
