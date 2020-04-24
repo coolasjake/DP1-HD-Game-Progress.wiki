@@ -1,4 +1,4 @@
-// list team roles and responsibilities 
+
 # 1.Team lead
 "Manages and leads a team of employees. Communicates company goals, safety practices, and deadlines to team. Motivates team members and assesses performance. Provides help to management, including hiring and training, and keeps management updated on team performance. Communicates concerns and policies among management and team members."
 ## Source:
