@@ -10,16 +10,16 @@ Responsible for maximizing the value of the products. Product owner roles are bu
 # 3.Developers
 "A standard Software Developer job description should include, but not be limited to:
 
-Researching, designing, implementing and managing software programs
-Testing and evaluating new programs
-Identifying areas for modification in existing programs and subsequently developing these modifications
-Writing and implementing efficient code
-Determining operational practicality
-Developing quality assurance procedures
-Deploying software tools, processes and metrics
-Maintaining and upgrading existing systems
-Training users
-Working closely with other developers, UX designers, business and systems analysts"
+- Researching, designing, implementing and managing software programs
+- Testing and evaluating new programs
+- Identifying areas for modification in existing programs and subsequently developing these modifications
+- Writing and implementing efficient code
+- Determining operational practicality
+- Developing quality assurance procedures
+- Deploying software tools, processes and metrics
+- Maintaining and upgrading existing systems
+- Training users
+- Working closely with other developers, UX designers, business and systems analysts"
 ## Source:
 Software Developer duties and responsibilities of the job
 https://www.roberthalf.com.au/employers/it-technology/software-developer-jobs
