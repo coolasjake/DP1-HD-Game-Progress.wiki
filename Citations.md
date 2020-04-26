@@ -8,4 +8,10 @@ This can be viewed on our [Trello board](https://trello.com/invite/b/DkLbf8x9/30
 > `This can be viewed on our [Trello board](trello link)`
 
 
-Monique will compile and format all the references at the end of the project and post them here
+
+
+
+***
+
+
+_Monique will compile and format all the references at the end of the project and post them here_
