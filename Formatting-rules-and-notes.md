@@ -25,6 +25,11 @@ This can be viewed on our [Trello board](https://trello.com/invite/b/DkLbf8x9/30
 
 ![Click comment](https://user-images.githubusercontent.com/61999686/80301311-b52bdd00-87e6-11ea-9ca3-e93cb21e4329.png)
 
-5. In the _WIKI_ you can now insert and image with this URL
+5. In the _Wiki_ you can now insert and image with this URL
  
 ![Insert Image](https://user-images.githubusercontent.com/61999686/80301348-00de8680-87e7-11ea-840e-2fef6bd8809c.png)
+
+
+***
+### An alternative markdown text generator to Wiki
+You can use a free [Milanote](https://milanote.com/) account to visually organise info. When you're done with a board, just hit **convert** and select the **markdown** option to generate a text file. You can now copy and paste this to the _Wiki_! 
