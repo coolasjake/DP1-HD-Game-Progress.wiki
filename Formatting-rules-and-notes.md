@@ -33,3 +33,5 @@ This can be viewed on our [Trello board](https://trello.com/invite/b/DkLbf8x9/30
 ***
 ### An alternative markdown text generator to Wiki
 You can use a free [Milanote](https://milanote.com/) account to visually organise info. When you're done with a board, just hit **convert** and select the **markdown** option to generate a text file. You can now copy and paste this to the _Wiki_! 
+
+View my Design Brief example [here](https://app.milanote.com/1JsBAA1chhe910)
