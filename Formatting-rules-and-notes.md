@@ -1,4 +1,4 @@
-non permanent page to keep notes about report
+### Citations 
 
-//add appendix to footer
-//make sure you refer/link to relevant documentation when possible- try not to double up on info
+### Using Images 
+[Image test 1](https://user-images.githubusercontent.com/61999686/80300985-5feecc00-87e4-11ea-98fe-e18d31793329.png)
