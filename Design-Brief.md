@@ -1,5 +1,3 @@
-# Design Brief
-
 ## About the client
 
 ### Background
