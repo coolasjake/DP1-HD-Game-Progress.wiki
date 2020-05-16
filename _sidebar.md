@@ -18,7 +18,6 @@
 * [Market Research](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Market-Research)
 * [Brainstorm](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Brainstorm)
 * [Initial Prototype](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Initial-Prototype)
-* [First Iteration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/First-Iteration)
 * [Feedback/Unit Testing](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Feedback-Unit-Testing)
 * [Second Iteration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Second-Iteration)
 * [Refinement/Final Prototype](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Refinement-Final-prototype)
