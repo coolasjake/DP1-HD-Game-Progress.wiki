@@ -1,7 +1,4 @@
 [Formatting Rules/Additional Notes](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Formatting-rules-and-notes)
-
-* [Executive Summary](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Executive-Summary)
-
 **Project Overview**
 * [Design Brief](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Design-Brief)
 * [Unit requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Unit-Requirements)
