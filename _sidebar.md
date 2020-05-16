@@ -8,7 +8,7 @@
 
 **Project Management**
 * [Project Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Project-Requirements)
-* [Research](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Research)
+* [Management Techniques](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Management-Techniques)
 * [Team Roles](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Team-Roles)
 * [Scheduling](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Scheduling)
 * [Management Tools](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Management-Tools)
