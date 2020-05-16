@@ -8,7 +8,7 @@ Product Overview:
 - Player can drop objects
 - Map decorations
 
-Outline
+## Outline
 The entire game was developed with visual studio and unity engine. Code is written in C# language.
 In this iteration connection of unity objects and scripts allows player to walk, jump, pick up and drop
 objects. All scripts are components of player object.
@@ -22,7 +22,7 @@ Walking script calculates obstacles in front of the player, so when the obstacle
 stepover it. Before player would block on every obstacle. It makes the movement more natural.
 Map edges are blocked with invisible walls (plains) to prevent player from felling off the map.
 
-Concerns
+## Concerns
 We managed to get the game working very fast and the results are promising. Right now we just have to
 improve the code and introduce more features to enrich the gameplay.
 Here are some example issues of the game at the current stage:
@@ -34,7 +34,7 @@ experience of the gameplay.
 - Due to changes and improvements of movement script, camera position and player’s shape, the
 pick up script has some issues with initializing an instance of an object. We are currently working
 on fixing this bug.
-Meeting product requirements
+## Meeting product requirements
 1. Relaxing gameplay:
 - Game doesn’t put any kind of pressure on the player. Scene includes assets such as sea, beach
 and mountains to provide relaxing experience and view. This will be improved in later iterations,
