@@ -1,4 +1,4 @@
-Product Overview
+# Product Overview
 
 - Features of Iteration 1 except:
 1. The inventory is unused.
@@ -8,3 +8,5 @@ Product Overview
 - Some objects will play harmonious sounds when nearby.
 - The scene hierarchy is organized and easy to manipulate.
 - A UI element indicates how far the player is from the nearest undiscovered item.
+
+## Outline
