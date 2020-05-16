@@ -3,6 +3,7 @@
 **Project Overview**
 * [Design Brief](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Design-Brief)
 * [Unit requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Unit-Requirements)
+* [Vision Statement](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Vision-Statement)
 
 **Project Management**
 * [Project Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Project-Requirements)
