@@ -18,7 +18,6 @@
 * [Initial Prototype](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Initial-Prototype)
 * [Feedback/Unit Testing](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Feedback-Unit-Testing)
 * [Second Iteration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Second-Iteration)
-* [Refinement/Final Prototype](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Refinement-Final-prototype)
 * [Presentation](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Presentation)
 
 **Reflection**
