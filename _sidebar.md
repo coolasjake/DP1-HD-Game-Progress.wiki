@@ -16,7 +16,7 @@
 * [Product Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Product-Requirements)
 * [Market Research](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Market-Research)
 * [Brainstorm](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Brainstorm)
-* [Initial Prototype](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Initial-Prototype)
+* [Initial Prototype: Product Overview](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Initial-Prototype:-Product-Overview)
 * [Test Driven Development](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Test-Driven-Development)
 * [Continuous Integration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Continuous-Integration)
 * [Second Iteration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Second-Iteration)
