@@ -35,21 +35,21 @@ experience of the gameplay.
 pick up script has some issues with initializing an instance of an object. We are currently working
 on fixing this bug.
 ## Meeting product requirements
-1. Relaxing gameplay:
+### Relaxing gameplay:
 - Game doesn’t put any kind of pressure on the player. Scene includes assets such as sea, beach
 and mountains to provide relaxing experience and view. This will be improved in later iterations,
 as team is planning to introduce more features such as a relaxing music.
-2. Using game mechanics:
+### Using game mechanics:
 - Scene has objects such as apples, swords, rocks or benches. Scene is also small and that leaves
 player with small area to move on. This encourages player to use objects that are around
 him/her. Game also offers mechanics such as movement or picking up objects in a very
 approachable way. It also encourages player to play with these mechanics.
-3. Player’s engagements:
+### Player’s engagements:
 - We put a lot of effort to provide the scene with as many interesting and diverse objects as it is
 possible. High density of objects that player can interact with ensures high level of player’s
 engagement. In later iteration this quality will be significantly improvee, as our team will provide
 player with more interesting interactions.
-4. Ability to create:
+###  Ability to create:
 - This iteration gives player a limited ability to create new things. We realise this is an important
 quality of our game that doesn’t exist yet. In future iterations we are planning to deliver this
 quality as a set of fully developed features, that will provide player with a diverse set of
