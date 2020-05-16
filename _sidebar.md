@@ -18,6 +18,7 @@
 * [Brainstorm](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Brainstorm)
 * [Initial Prototype](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Initial-Prototype)
 * [Test Driven Development](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Test-Driven-Development)
+* [Continuous Integration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Continuous-Integration)
 * [Second Iteration](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Second-Iteration)
 * [Presentation](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Presentation)
 
