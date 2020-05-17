@@ -1,1 +1,7 @@
-//use a GANTT chart ayesies- also the requirements technique with the cards- priority/resources and then make priority chart. Link to 4.2C task meybe
+Creating detailed schedules are important as they serve as guide for all involved stake holders and project members to refer to. Often, project won't follow the initial schedule as unpredictable factors interfere with it's progress. To help work around this, our team used a popular scheduling tool known as a Gantt charts. View the project's detailed **Gantt Chart** [here](https://drive.google.com/open?id=1PHUVb7y9cL4_szWVlbAyJdneKq4-iD9n).
+![schedule 1](https://user-images.githubusercontent.com/61999686/82136732-e763b400-9853-11ea-9e83-986590788f17.png)
+![Schedule 2](https://user-images.githubusercontent.com/61999686/82136733-edf22b80-9853-11ea-8478-d256191be6c6.png)
+![Schedule 3](https://user-images.githubusercontent.com/61999686/82136736-f5193980-9853-11ea-8774-7d655ea8bc4f.png)
+
+The team also actively used this concurrently with our [Trello Wiki Documentation Board](https://trello.com/invite/b/DkLbf8x9/302bd8883d6de298b59c97e0322a6d27/wiki-documentation) and [Trello HD Project Board](https://trello.com/invite/b/IViqXDva/a7fdfaa187669e79095d7d81aa075717/hd-project) as these were significantly easier to navigate and update when necessary.
+![Trello Scheduling](https://user-images.githubusercontent.com/61999686/82136848-5d1c4f80-9855-11ea-9847-7e82ad23a25d.png)
