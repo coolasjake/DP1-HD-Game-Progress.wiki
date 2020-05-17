@@ -16,3 +16,5 @@ Team work and project management can be a negative and derailing experience. Wit
 ### Scrum Sprint
 `https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Scrum-Sprint - we did this once for the second iteration, kinda used elements but did not do it fully like a traditional scrum sprint becausae the project duration is pretty short anyway and fuck meeting up everyday`
 
+## Gantt Charts
+
