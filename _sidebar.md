@@ -28,4 +28,6 @@
 * [Overcoming Difficulties](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Overcoming-Difficulties)
 * [Meeting the Brief/Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Meeting-the-Brief) 
 
+[**Citations**](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Citations)
+
 
