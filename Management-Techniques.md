@@ -1,3 +1,12 @@
+Sources:
+* Haughey, D 2019, ‘MoSCoW Method’, ProjectSmart, viewed 21/5/2020, https://www.projectsmart.co.uk/moscow-method.php
+* Grant, M 2019, Gant Chart Definition, Investopedia, viewed 21/5/2020, < https://www.investopedia.com/terms/g/gantt-chart.asp>
+* ‘Sprint Backlog’, in Scrum 2020, What is a Sprint Backlog?, Scrum.org, viewed 21/05/2020, https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/2017-03/SprintBacklog_0.png
+* ‘Moscow Prioritisation Categories’ in Product Plan 2020, What is MoSCow Prioritization? | Overview of the MoSCow Method, viewed 21/05/2020, https://www.productplan.com/uploads/2019/01/MoSCoW-Prioritization-1024x536.png
+*  AWS, 2020, What is Continuous Integration?, Amazon Web Services, viewed 20/5/2020, https://aws.amazon.com/devops/continuous-integration/
+* AgileAcademyAus 2011, Agile in Practice: Continuous Integration, April 28th, <https://www.youtube.com/watch?v=RcTFpNlkiUs>.
+
+
 Team work and project management can be a negative and derailing experience. With proper research and the use of the correct management techniques, this can not only be avoided but the project can then be encouraged to reach new heights. This page briefly outlines the techniques used by the team throughout the project, and how useful it was. 
 
 ## MoSCow & Product Backlog 
