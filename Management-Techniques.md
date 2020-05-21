@@ -43,14 +43,14 @@ Closely supported by TDD, the team also heavily used [Continuous Integration](ht
 ## Scrum Sprint
 [Scrum Sprints](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Scrum-Sprint), like iterations are phases within a products lifecycle containing small iterations or implementations to a greater whole product. Scrum Sprints are defined by having a set deliverable or goal at the end of them such as an early prototype, a certain level of functionality or a finished product.
 We had 3 scrum sprints throughout our product:
-### Initial Iteration - Alpha
+## Initial Iteration - Alpha
 This sprint revolved around developing the basic features of our game including the following: 
 * Player movement (WASD, Mouse Camera)
 * A bare environment to walk around on
 * Basic folder/file structure
 * Invisible walls on edge of island
 Which we successfully completed on time with an Alpha Release as the final product.
-### Initial Iteration - Beta
+## Initial Iteration - Beta
 The Beta sprint sought to build off the foundations of our alpha and improve the depth of gameplay. This version included the following:
 * Player Jump
 * Gravity
@@ -58,7 +58,7 @@ The Beta sprint sought to build off the foundations of our alpha and improve the
 * Interactable Items
 * Player Pickup System
 This sprint was concluded with the completion of our deliverable product version titled Beta Release.
-### Second Iteration
+## Second Iteration
 The final sprint was the final and ultimately optional sprint of the project – with the team proud of their work they decided that if they decided it was worthwhile they would implement the following features:
 * Sprint
 * Inventory System
@@ -67,7 +67,7 @@ The final sprint was the final and ultimately optional sprint of the project –
 * AI
 The team followed several more scrum sprint styled management techniques during the second iteration of the project as outline in [Scrum Sprints](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Scrum-Sprint) documentation.
 
-### Gantt Charts
+## Gantt Charts
 Simply put, a Gantt chart is a graphical depiction of a project’s schedule (Grant, 2019). Gantt charts are widely used within project management and are a useful tool for simplifying complex projects for team members. They can take into account deadlines, resources, dependencies & due dates among other things.
 
 Gantt charts within this project were ineffective and somewhat of a waste of time as unlike in the software development industry member of this group have other commitments such as casual jobs, other subjects & assessments and changing schedules which often lead to variable deadlines and progress.
