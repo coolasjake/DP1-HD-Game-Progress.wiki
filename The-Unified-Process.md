@@ -2,7 +2,7 @@ http://www.bawiki.com/wiki/Unified-Process.html
 
 https://techterms.com/definition/rup
 
-The Unified Process (UP)is an iterative agile approach to software development. This process is popular for is flexible framework, although it can unintentionally become quite document heavy. The most extensively documented UP is currently the [Rational Unified Process](https://techterms.com/definition/rup). This process outlines four stages:
+The Unified Process (UP) is an iterative agile approach to software development. This process is popular for is flexible framework, although it can unintentionally become quite document heavy. The most extensively documented UP is currently the [Rational Unified Process](https://techterms.com/definition/rup). This process outlines four stages:
 1. **Inception** - Team outlines project details and required resources. With this information the team decides whether or not to pursue the project.
 2. **Elaboration** - The project's architecture is established and required resources are further evaluated. Further research is made develop a better understanding of the problem domain. 
 3. **Construction** - The project is designed, developed and tested until completed. 
