@@ -1,6 +1,6 @@
 # Product Overview
 
-- Uses features of Iteration 1 except:
+Uses features of Iteration 1 except:
 1. The inventory is unused.
 1. Objects are 'held' by the player like in Skyrim.
 - The map contains an obvious 'base' for the player at the center.
