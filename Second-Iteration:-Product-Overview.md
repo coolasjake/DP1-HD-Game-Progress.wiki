@@ -3,17 +3,20 @@
 Uses features of Iteration 1 except:
 1. The inventory is unused.
 1. Objects are 'held' by the player like in Skyrim.
-- The map contains an obvious 'base' for the player at the center.
-- There are a variety of interesting objects to pick up.
-- Some objects will play harmonious sounds when near the player.
+- Many objects will play harmonious sounds when near the player.
+- These objects can be picked up and moved to change the music dynamically.
+- Interaction with objects is now more intuitive and free.
+- The object which will be picked up if the button is pressed now changes color.
 - The scene hierarchy is organized and easy to manipulate.
 - A UI element indicates how far the player is from the nearest undiscovered item.
-- Interaction with objects is now more intuitive.
+- The world now contains ambient sound effects.
+- Player movement is greatly improved.
 
 ## Outline
 Like in iteration 1, scripts are used to interact with the Unity engine in order to create the required interactions. Most behavior is controlled through script components of the player object, but now there are also scripts within each object that interfaces with the sounds and causes the objects to pulse in time with their tracks.
 The scene has been cleaned up in order to make understanding the hierarchy and finding objects easier, and to make better use of parent/child features. The scene itself has also been improved in a number of small ways, such as removing unnecessary colliders from mushrooms and grass.
 A UI element has been added which fills up and turns red when the player is close to an object to make finding them easier.
+The movement, especially the jumping, has been greatly improved from a janky teleport-up then float-down, to more standard jumping physics, though with values that reflect the casual and relaxing feel of the game.
 
 ## Concerns
 Though the core elements of the game are functioning, and adequately solve the problems they were trying to address, most of them lack polish and professionalism. Some examples are:
