@@ -12,10 +12,10 @@
 * [Team Roles](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Team-Roles)
 * [Scheduling](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Scheduling)
 * [Management Tools](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Management-Tools)
-
-**Design Pipeline**
 * [Product Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Product-Requirements)
 * [Market Research](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Market-Research)
+
+**Design Pipeline**
 * [Brainstorm](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Brainstorm)
 * [Initial Prototype: Product Overview](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Initial-Prototype:-Product-Overview)
 * [Test Driven Development](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Test-Driven-Development)
