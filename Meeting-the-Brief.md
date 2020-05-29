@@ -12,4 +12,4 @@ Additionally, the team's solution design met all the *SHOULD* requirements by al
 The team is confident that we met the original brief requirements which was:
 > To complete a playable prototype that has been briefly tested. This prototype should accurately depict the game play and any other unique elements/mechanics.
 
-Please refer to our ![https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Presentation](Presentation) to see the game play that supports this. 
+Please refer to our [Presentation](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Presentation) to see the game play that supports this. 
