@@ -47,7 +47,7 @@ June 15th, 2020
 
 ### Concept
 
-A meditative game with lofi hip-hop aesthetics.
+A meditative game with chill aesthetics.
 
 ### Description
 
