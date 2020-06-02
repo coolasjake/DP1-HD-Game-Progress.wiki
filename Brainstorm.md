@@ -1,5 +1,3 @@
-# Brainstorm
-
 ## Burning Image
 
 **A game where you can take a picture of an object in the world, and then ‘burn the image’ to create a temporary copy of it in order to fight opponents. The copy would maintain the physics properties of the object, so if you took a picture of a boulder rolling down a hill when you summoned it the boulder would be created with diagonal velocity, allowing you to ‘throw’ it at enemies.**
