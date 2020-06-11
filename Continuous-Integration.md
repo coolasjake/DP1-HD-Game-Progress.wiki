@@ -22,3 +22,5 @@ Discord Ping - allows members to tag a specific member to see a message
 Whilst unit testing ideally is a key aspect of Continuous Integration unfortunately in Unity it is not a very realistic expectation. Due to the nature of 3D games relying on constant physics updates and input from playing hundreds of times per second it is not easy to write unit tests to see how a unit will perform as you would need to give it arbitrary parameters which would not be useful in a real player testing environment. 
 
 To combat this members of the group were careful with what they pushed to the repository and rigorously play tested their changes before pushing. Another useful tool team members used in place of unit testing was Debug.Log("") which allows for the printing of a message to the console upon the calling of a method. This was useful as it gave static feedback to a constantly changing environment, allowing us to print things like "player is grounded" when a ground check was performed on the player. 
+
+Additional information on how CI was setup for future integration can be found [here](https://drive.google.com/file/d/1UJ1-H1F96jqpNU3CTodcfOokDhqHZHGZ/view?usp=sharing)
