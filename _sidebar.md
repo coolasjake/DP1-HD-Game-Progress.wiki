@@ -25,7 +25,6 @@
 
 **Solution**
 * [Coding and Project Practices](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Coding-and-Project-Practices)
-* [Program Overview](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Program-Overview)
 * [Presentation](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Presentation)
 * [File Summary](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/File-Summary)
 
