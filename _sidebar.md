@@ -29,7 +29,6 @@
 * [File Summary](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/File-Summary)
 
 **Reflection**
-* [Project and Process Reflection](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Project-and-Process-Reflection)
 * [Overcoming Difficulties](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Overcoming-Difficulties)
 * [Meeting the Brief/Requirements](https://github.com/coolasjake/DP1-HD-Game-Progress/wiki/Meeting-the-Brief) 
 
